@@ -27,7 +27,7 @@ body { margin:0; font-family:sans-serif; color:#333; } /* kein oberer Rand! */
   position: relative;
   width: 100%; /* 100% der Breite des Elternelements */
   max-width: 800px; /* Optional – maximale Breite auf großen Bildschirmen */
-  aspect-ratio: 16 / 9; /* Seitenverhältnis (optional, für gleichmäßige Höhe) */
+  aspect-ratio: 4 / 3; /* Seitenverhältnis (optional, für gleichmäßige Höhe) */
   margin: auto;
   overflow: hidden;
 }
