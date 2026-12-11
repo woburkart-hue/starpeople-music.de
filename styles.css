@@ -120,3 +120,11 @@ body {
   padding: 0 20px;            /* etwas Rand links/rechts für kleine Bildschirme */
   text-align: center;
 }
+
+/* Links im Footer ebenfalls weiß darstellen */
+.footer-content a,
+.footer-content a:visited,
+.footer-content a:hover,
+.footer-content a:active {
+  color: #ffffff !important;
+}
