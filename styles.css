@@ -1,7 +1,7 @@
 body { margin:0; font-family:sans-serif; color:#333; } /* kein oberer Rand! */
 
 .hero-small {
-  height: 20vh;
+  height: 10vh;
   background-color: #1034A6; /* = Hintergrundfarbe des Logos */
   display: flex;
   justify-content: center;
