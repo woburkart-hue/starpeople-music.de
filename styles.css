@@ -2,7 +2,7 @@ body { margin:0; font-family:sans-serif; color:#333; } /* kein oberer Rand! */
 
 .hero-small {
   height: 20vh;
-  background-color: #ffcc33; /* = Hintergrundfarbe deines Bildes */
+  background-color: #1034A6; /* = Hintergrundfarbe deines Bildes */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -107,7 +107,7 @@ body {
 }
 
 .site-footer {
-  background-color: #ffcc33;     /* dunkler Hintergrund */
+  background-color: #1034A6;     /* dunkler Hintergrund */
   color: black;               /* Textfarbe */
   width: 100%;                /* volle Breite */
   padding: 20px 0;            /* vertikaler Abstand */
