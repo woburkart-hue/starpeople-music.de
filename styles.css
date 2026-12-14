@@ -16,6 +16,29 @@ body { margin:0; font-family:sans-serif; color:#333; } /* kein oberer Rand! */
   display: block;
 }
 
+.main-menu {
+  background-color: #10243C;
+}
+
+.main-menu a,
+.main-menu summary {
+  color: #FFFFFF;
+}
+
+.main-menu a:hover,
+.main-menu summary:hover {
+  color: #A5C8F5;
+}
+
+.dropdown-content {
+  background-color: #10243C;
+}
+
+.dropdown-content a:hover {
+  background-color: #25476A;
+  color: #FFFFFF;
+}
+
 .text-container {
   max-width: 800px;     /* maximale Breite */
   margin: 0 auto;        /* horizontal zentriert */
