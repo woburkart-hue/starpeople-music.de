@@ -16,29 +16,74 @@ body { margin:0; font-family:sans-serif; color:#333; } /* kein oberer Rand! */
   display: block;
 }
 
+/* Hauptmenü */
+
 .main-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
   background-color: #10243C;
+  gap: 35px;
+  padding: 14px;
 }
 
 .main-menu a,
 .main-menu summary {
   color: #FFFFFF;
+  text-decoration: none;
+  font-size: 17px;
+  cursor: pointer;
 }
 
 .main-menu a:hover,
 .main-menu summary:hover {
-  color: #A5C8F5;
+  color: #E5C343;
+}
+
+/* Dropdown-Menü */
+
+.dropdown {
+  position: relative;
 }
 
 .dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
   background-color: #10243C;
+  min-width: 180px;
+  z-index: 1000;
+  box-shadow: 0 5px 15px #0004;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 12px 20px;
 }
 
 .dropdown-content a:hover {
   background-color: #25476A;
-  color: #FFFFFF;
+  color: #E5C343;
 }
 
+/* Smartphone-Darstellung */
+
+@media (max-width: 600px) {
+  .main-menu {
+    gap: 15px;
+  }
+
+  .main-menu a,
+  .main-menu summary {
+    font-size: 15px;
+  }
+
+  .dropdown-content {
+    left: auto;
+    right: 0;
+  }
+}
 .text-container {
   max-width: 800px;     /* maximale Breite */
   margin: 0 auto;        /* horizontal zentriert */
